@@ -10,6 +10,6 @@ User can manipulate **Roles**, **policy Rules**, **Resource**, **Service** data 
 For a detailed explanation of **K2HR3**, please see [here](https://k2hr3.antpick.ax/usage_app.html).
 
 # About AntPickax
-**K2HDKC Node.js** is one of AntPickax products Yahoo! JAPAN publishes as open source.
+**K2HR3** is one of AntPickax products Yahoo! JAPAN publishes as open source.
 For a detailed explanation of **AntPickax**, please see [here](https://antpick.ax/).
 
